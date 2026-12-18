@@ -1,0 +1,2 @@
+#pragma once
+#define ENVIRONMENTTEST_VERSION "@PROJECT_VERSION@"
